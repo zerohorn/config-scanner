@@ -1,0 +1,19 @@
+# Configuration Match Patterns
+# One pattern per line - lines starting with # are ignored
+# Matches any configuration line containing these patterns
+
+# Example: Specific logging server
+# logging 10.1.1.100
+
+# Example: SNMP community strings
+# snmp-server community public
+# snmp-server community private
+
+# Example: Spanning-tree settings
+# spanning-tree portfast bpduguard default
+
+# Example: NTP server
+# ntp server 192.168.1.50
+
+# Example: nbar
+ip nbar
